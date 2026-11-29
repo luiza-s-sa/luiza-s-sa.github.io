@@ -4,7 +4,6 @@
   align-items: center;
   height: var(--header-altura);
   border-bottom: 1px solid var(--dot-color);
-  position: relative;
 }
 
 .logo {
@@ -30,7 +29,8 @@
   font-family: var(--fonte-texto);
   font-size: 0.9rem;
 }
-.links:hover {
+.links:hover,
+.links:focus-visible {
   color: var(--destaque)
 }
 .contato {
@@ -60,10 +60,12 @@
   transform: translateY(-.25rem);
 }
 
+
 .navMobile {
-  position: absolute;
+  position: fixed;
   left: 0;
   right: 0;
+  bottom: var(--footer-altura);
   display: flex;
   flex-direction: column;
   font-family: var(--fonte-titulo);
@@ -74,16 +76,50 @@
   background-color: var(--background);
   z-index: 100;
   visibility: hidden;
+  counter-reset: item; 
 }
 .navMobile a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 5rem;
   transform: translateX(-10px);
   border-bottom: 1px solid var(--dot-color);
+  margin-inline: var(--container-padding)
+}
+.navMobile .contato {
+  margin-top: auto;
+  margin-bottom: 0.5rem;
+  justify-content: center;
+  font-family: var(--fonte-texto);
+  font-size: 1.25rem;
+  min-height: 3.5rem;
+  border: none;
 }
 .navMobileActive {
   visibility: visible;
 }
 .navMobileActive a {
-  line-height: var(--header-altura);
   transform: none;
   transition: transform .3s;
+}
+
+.navMobile a:not(.contato)::before {
+  counter-increment: item;
+  content: '0' counter(item);
+  font-family: var(--fonte-mono);
+  font-size: 1rem;
+  color: var(--texto);
+}
+
+.navMobile a:not(.contato)::after {
+  font-size: 1.5rem;
+  color: var(--destaque);
+  margin-left: auto;
+}
+.navMobile a:not([target="_blank"])::after {
+  content: "→";
+}
+.navMobile a:not(.contato)[target="_blank"]::after {
+  content: "↗";
 }

@@ -1,7 +1,7 @@
 :root {
   --dot-color: rgba(0,0,0,.15);
   --dot-size: 1px;
-  --dot-gap: 24px;
+  --dot-gap: 1.5rem;
   --dots: radial-gradient(var(--dot-color) var(--dot-size), transparent calc(var(--dot-size) + 0.4px));
   --background: #F2F0EB;
   --fonte-titulo: 'Instrument Serif', Georgia, serif;
@@ -12,6 +12,8 @@
   --destaque: #1d4dff;
   --sobre-destaque: #fff;
   --header-altura: 4.5rem;
+  --footer-altura: 4.5rem;
+  --container-padding: 1rem;
 }
 
 * {
@@ -33,4 +35,5 @@ a {
 .container {
   max-width: 80rem;
   margin: auto;
+  padding: 0 var(--container-padding); 
 }
