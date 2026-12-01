@@ -7,6 +7,11 @@ const Header = () => {
   const mobile = useMedia('(max-width: 40rem)');
   const [mobileMenu, setMobileMenu] = React.useState(false);
 
+  React.useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (!mobile) setMobileMenu(false);
+  }, [mobile]);
+
   return (
     <header className={styles.header}>
       <Link to="/" className={styles.logo}>

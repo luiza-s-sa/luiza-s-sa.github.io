@@ -37,3 +37,7 @@ a {
   margin: auto;
   padding: 0 var(--container-padding); 
 }
+
+:focus-visible {
+  outline: 1px solid var(--destaque);
+}

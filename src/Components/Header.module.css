@@ -41,26 +41,46 @@
 }
 
 
+/* estilos mobile */
+/* botão */
 .mobileButton {
-  height: 2.5rem;
-  width: 2.5rem;
+  height: 2.75rem;
+  width: 2.75rem;
   background: transparent;
   color: var(--texto);
   border: none;
   cursor: pointer;
+  position: relative;
+  margin-right: -.5rem;
 }
-.mobileButton::after {
+
+.mobileButton::after,
+.mobileButton::before {
   content: '';
-  display: block;
+  position: absolute;
+  margin: auto;
+  inset: 0;
   width: 1.5rem;
-  height: 1.75px;
+  height: 2px;
   border-radius: 2px;
   background: currentColor;
-  box-shadow: 0 .5rem currentColor;
-  transform: translateY(-.25rem);
+  transition: transform .3s;
+}
+.mobileButton::after {
+  transform: translateY(.25rem) rotate(0deg);
+}
+.mobileButton::before {
+  transform: translateY(-.25rem) rotate(0deg);
 }
 
+.mobileButtonActive::after {
+  transform: translateY(0) rotate(45deg);
+}
+.mobileButtonActive::before {
+  transform: translateY(0) rotate(-45deg);
+}
 
+/* painel de navegação */
 .navMobile {
   position: fixed;
   left: 0;
@@ -83,9 +103,9 @@
   align-items: center;
   gap: 1rem;
   min-height: 5rem;
-  transform: translateX(-10px);
   border-bottom: 1px solid var(--dot-color);
-  margin-inline: var(--container-padding)
+  margin-inline: var(--container-padding);
+  transform: translateX(-10px);
 }
 .navMobile .contato {
   margin-top: auto;
@@ -96,13 +116,6 @@
   min-height: 3.5rem;
   border: none;
 }
-.navMobileActive {
-  visibility: visible;
-}
-.navMobileActive a {
-  transform: none;
-  transition: transform .3s;
-}
 
 .navMobile a:not(.contato)::before {
   counter-increment: item;
@@ -111,7 +124,6 @@
   font-size: 1rem;
   color: var(--texto);
 }
-
 .navMobile a:not(.contato)::after {
   font-size: 1.5rem;
   color: var(--destaque);
@@ -122,4 +134,12 @@
 }
 .navMobile a:not(.contato)[target="_blank"]::after {
   content: "↗";
+}
+
+.navMobileActive {
+  visibility: visible;
+}
+.navMobileActive a {
+  transform: none;
+  transition: transform .3s;
 }
