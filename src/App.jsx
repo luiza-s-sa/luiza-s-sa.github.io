@@ -8,19 +8,28 @@ import About from './Components/About';
 import Projects from './Components/Projects';
 
 const App = () => {
+  const [tema, setTema] = React.useState(() => {
+    return (window.localStorage.getItem('tema') ??
+      window.matchMedia('(prefers-color-scheme: dark)').matches)
+      ? 'escuro'
+      : 'claro';
+  });
+
   return (
     <div>
       <BrowserRouter>
         <div className="container">
           <Header />
-          <main>
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/sobre" element={<About />} />
-              <Route path="/projetos" element={<Projects />} />
-            </Routes>
+          <main className="mainContainer">
+            <div className="content">
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/sobre" element={<About />} />
+                <Route path="/projetos" element={<Projects />} />
+              </Routes>
+            </div>
           </main>
-          <Footer />
+          <Footer tema={tema} setTema={setTema} />
         </div>
       </BrowserRouter>
     </div>

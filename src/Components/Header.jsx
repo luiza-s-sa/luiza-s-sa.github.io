@@ -13,7 +13,7 @@ const Header = () => {
   }, [mobile]);
 
   return (
-    <header className={styles.header}>
+    <header className={`${styles.header} content`}>
       <Link to="/" className={styles.logo}>
         LS
       </Link>

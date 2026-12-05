@@ -33,9 +33,22 @@ a {
 }
 
 .container {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+.mainContainer {
+  width: 100%;
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--texto-secundario) transparent;
+}
+.content {
   max-width: 80rem;
-  margin: auto;
-  padding: 0 var(--container-padding); 
+  padding: 0 var(--container-padding);
+  margin-inline: auto;
+  width: 100%; /* necessário para Header e Footer pois são filhos do container que é flex em coluna */
 }
 
 :focus-visible {
