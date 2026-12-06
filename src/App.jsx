@@ -18,7 +18,7 @@ const App = () => {
   }, [tema]);
 
   return (
-    <div>
+    <>
       <BrowserRouter>
         <div className="container">
           <Header />
@@ -34,7 +34,7 @@ const App = () => {
           <Footer tema={tema} setTema={setTema} />
         </div>
       </BrowserRouter>
-    </div>
+    </>
   );
 };
 

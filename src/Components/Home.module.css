@@ -1,3 +1,37 @@
 .home {
-  height: 2500px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+}
+.home h1 {
+  font-size: 8rem;
+}
+
+.foto {
+  height: 25rem;
+  border-radius: 50%;
+  outline: 1px solid var(--destaque);
+  outline-offset: 1rem;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.sobreBtn {
+  font-family: var(--fonte-texto);
+  font-size: .9rem;
+  border-bottom: 1px solid var(--texto);
+}
+.sobreBtn::after {
+  content: ' →';
+}
+
+.descricao {
+  font-size: 1.2rem;
+  margin-top: 1rem;
 }

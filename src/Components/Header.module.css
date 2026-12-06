@@ -29,17 +29,29 @@
   font-family: var(--fonte-texto);
   font-size: 0.9rem;
 }
-.links:hover,
-.links:focus-visible {
-  color: var(--destaque)
+
+.links span {
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: .2rem;
+  text-decoration-thickness: 1.5px;
+  transition: text-decoration-color .3s, text-underline-offset .3s;
 }
-.contato {
-  background: var(--destaque);
-  color: var(--sobre-destaque);
-  padding: .6rem 1.2rem;
-  border-radius: 2rem;
+.links span:hover,
+.links span:focus-visible {
+  text-decoration-color: var(--destaque);
+  text-underline-offset: .4rem;
 }
 
+  /* content: '';
+  position: absolute;
+  margin: auto;
+  inset: 0;
+  width: 1.5rem;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform .3s; */
 
 /* estilos mobile */
 /* botão */
@@ -111,7 +123,6 @@
   margin-top: auto;
   margin-bottom: 1.5rem;
   justify-content: center;
-  font-family: var(--fonte-texto);
   font-size: 1.25rem;
   min-height: 3.5rem;
   border: none;

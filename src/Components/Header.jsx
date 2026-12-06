@@ -26,14 +26,14 @@ const Header = () => {
           onClick={() => setMobileMenu(false)}
           to="/sobre"
         >
-          Sobre
+          <span>Sobre</span>
         </Link>
         <Link
           className={styles.links}
           onClick={() => setMobileMenu(false)}
           to="/projetos"
         >
-          Projetos
+          <span>Projetos</span>
         </Link>
         <a
           href="https://github.com/luiza-s-sa"
@@ -42,7 +42,7 @@ const Header = () => {
           className={styles.links}
           onClick={() => setMobileMenu(false)}
         >
-          Github
+          <span>Github</span>
         </a>
         <a
           href="https://www.linkedin.com/in/luizassa/"
@@ -51,13 +51,13 @@ const Header = () => {
           className={styles.links}
           onClick={() => setMobileMenu(false)}
         >
-          LinkedIn
+          <span>LinkedIn</span>
         </a>
         <a
           href="https://wa.me/message/222CUARQY7NJL1"
           target="_blank"
           rel="noopener noreferrer"
-          className={styles.contato}
+          className={`${styles.contato} btn`}
           onClick={() => setMobileMenu(false)}
         >
           Contato

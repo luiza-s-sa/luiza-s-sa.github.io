@@ -45,6 +45,15 @@ a, button {
   color: inherit;
 }
 
+.btn {
+  background: var(--destaque);
+  color: var(--sobre-destaque);
+  padding: .6rem 1.2rem;
+  border-radius: 2rem;
+  font-family: var(--fonte-texto);
+  font-size: 0.9rem;
+}
+
 .container {
   height: 100dvh;
   display: flex;
@@ -56,14 +65,35 @@ a, button {
   overflow-y: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--texto-secundario) transparent;
+  display: flex;
 }
 .content {
   max-width: 80rem;
   padding: 0 var(--container-padding);
   margin-inline: auto;
   width: 100%; /* necessário para Header e Footer pois são filhos do container que é flex em coluna */
+  display: flex;
 }
 
 :focus-visible {
   outline: 1px solid var(--destaque);
+}
+
+.titulo {
+  font-family: var(--fonte-titulo);
+  color: var(--texto);
+  font-weight: lighter;
+  font-size: 5rem;
+}
+.antetitulo {
+  font-family: var(--fonte-mono);
+  color: var(--texto-secundario);
+  font-weight: lighter;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+}
+.texto {
+  font-family: var(--fonte-texto);
+  color: var(--texto);
+  font-size: .9rem;
 }
