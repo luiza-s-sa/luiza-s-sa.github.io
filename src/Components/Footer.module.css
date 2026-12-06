@@ -7,3 +7,29 @@
   font-family: var(--fonte-mono);
   font-size: 0.85rem;
 }
+
+.btn {
+  background-color: transparent;
+  color: var(--texto);
+  border: 1px solid var(--texto);
+  border-radius: 2rem;
+  padding: 0.5rem 0.75rem;
+  font-family: var(--fonte-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+  transition: .4s;
+}
+
+.icone {
+  height: 1.25rem;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background-color: var(--texto);
+  color: var(--background);
+}

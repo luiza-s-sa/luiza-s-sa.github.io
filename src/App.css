@@ -14,7 +14,19 @@
   --header-altura: 4.5rem;
   --footer-altura: 4.5rem;
   --container-padding: 1rem;
+  color-scheme: light;
 }
+
+:root[data-tema="escuro"] {
+  --dot-color: rgba(255,255,255,.15);
+  --background: #0F0F0E;
+  --texto: #EDEAE3;
+  --texto-secundario: #A3A098;
+  --destaque: #6B8BFF;
+  --sobre-destaque: #fff;
+  color-scheme: dark;
+}
+
 
 * {
   box-sizing: border-box;
@@ -25,9 +37,10 @@ body {
   background-color: var(--background);
   background-image: var(--dots);
   background-size: var(--dot-gap) var(--dot-gap);
+  color: var(--texto);
 }
 
-a {
+a, button {
   text-decoration: none;
   color: inherit;
 }

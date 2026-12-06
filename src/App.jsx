@@ -8,12 +8,14 @@ import About from './Components/About';
 import Projects from './Components/Projects';
 
 const App = () => {
-  const [tema, setTema] = React.useState(() => {
-    return (window.localStorage.getItem('tema') ??
-      window.matchMedia('(prefers-color-scheme: dark)').matches)
-      ? 'escuro'
-      : 'claro';
-  });
+  const [tema, setTema] = React.useState(() =>
+    localStorage.getItem('tema') === 'escuro' ? 'escuro' : 'claro',
+  );
+
+  React.useEffect(() => {
+    document.documentElement.setAttribute('data-tema', tema);
+    localStorage.setItem('tema', tema);
+  }, [tema]);
 
   return (
     <div>
