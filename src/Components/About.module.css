@@ -1,0 +1,30 @@
+.about {
+  display: grid;
+  grid-template-columns: 1fr 0.25fr 0.75fr;
+  flex: 1;
+  align-items: center;
+}
+
+.apresentacao {
+  grid-column: 1;
+}
+.dados {
+  grid-column: 3;
+}
+
+.descricao {
+  font-family: var(--fonte-titulo);
+  font-size: 1.7rem;
+  margin-bottom: 1rem;
+}
+
+.vamosConversar {
+  color: var(--destaque);
+  font-family: var(--fonte-titulo);
+  font-style: italic;
+  font-size: 1.7rem;
+  margin-top: 50px;
+}
+.vamosConversar::after {
+  content: ' →';
+}
