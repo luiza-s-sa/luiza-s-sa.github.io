@@ -15,8 +15,6 @@
   border-radius: 50%;
   outline: 1px solid var(--destaque);
   outline-offset: 1rem;
-}
-.fotoContainer {
   margin-right: 1rem;
 }
 
@@ -58,9 +56,10 @@
   .foto {
     height: 18rem;
     outline-offset: .5rem;
+    margin-right: 0;
+    margin-bottom: 3rem;
   }
   .fotoContainer {
     align-self: center;
-    margin-right: 0;
   }
 }
