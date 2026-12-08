@@ -6,8 +6,8 @@ import minhaFoto from '../assets/luiza.jpeg';
 const Home = () => {
   return (
     <section className={styles.home}>
-      <div>
-        <h2 className="antetitulo">/ Porto Alegre, RS</h2>
+      <div className={styles.info}>
+        <p className="antetitulo">/ Porto Alegre, RS</p>
         <h1 className="titulo">Luiza Sá</h1>
         <p className={`${styles.descricao} texto`}>
           Desenvolvedora front-end com formação em Arquitetura.
@@ -21,8 +21,12 @@ const Home = () => {
           </Link>
         </div>
       </div>
-      <div>
-        <img className={styles.foto} src={minhaFoto} alt="Luiza Sá" />
+      <div className={styles.fotoContainer}>
+        <img
+          className={styles.foto}
+          src={minhaFoto}
+          alt="Foto em preto e branco de Luiza Sá"
+        />
       </div>
     </section>
   );

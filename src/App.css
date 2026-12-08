@@ -40,6 +40,9 @@ body {
   background-size: var(--dot-gap) var(--dot-gap);
   color: var(--texto);
 }
+h1, h2, h3 {
+  font-weight: lighter;
+}
 
 a, button {
   text-decoration: none;

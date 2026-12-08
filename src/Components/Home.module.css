@@ -3,16 +3,21 @@
   justify-content: space-between;
   align-items: center;
   flex: 1;
+  gap: 1rem
 }
 .home h1 {
   font-size: 8rem;
 }
-
 .foto {
   height: 25rem;
+  aspect-ratio: '1:1';
+  object-fit: cover;
   border-radius: 50%;
   outline: 1px solid var(--destaque);
   outline-offset: 1rem;
+}
+.fotoContainer {
+  margin-right: 1rem;
 }
 
 .links {
@@ -34,4 +39,28 @@
 .descricao {
   font-size: 1.2rem;
   margin-top: 1rem;
+}
+
+@media (max-width: 55rem) {
+  .home {
+    flex-direction: column;
+    align-items: start;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    gap: 5rem;
+  }
+  .home h1 {
+    font-size: 6rem;
+  }
+  .info {
+    margin-right: 0;
+  }
+  .foto {
+    height: 18rem;
+    outline-offset: .5rem;
+  }
+  .fotoContainer {
+    align-self: center;
+    margin-right: 0;
+  }
 }

@@ -1,30 +1,48 @@
-.about {
+.containerAbout {
   display: grid;
-  grid-template-columns: 1fr 0.25fr 0.75fr;
+  grid-template-columns: 2fr 1fr;
   flex: 1;
   align-items: center;
 }
 
-.apresentacao {
+.about {
   grid-column: 1;
+  padding-right: 10rem;
 }
 .dados {
-  grid-column: 3;
+  grid-column: 2;
 }
 
-.descricao {
+.intro {
   font-family: var(--fonte-titulo);
   font-size: 1.7rem;
   margin-bottom: 1rem;
 }
 
-.vamosConversar {
+.apresentacao {
+  margin-bottom: 2rem;
+  font-size: .85rem;
+}
+
+.btnConversar {
   color: var(--destaque);
   font-family: var(--fonte-titulo);
   font-style: italic;
   font-size: 1.7rem;
-  margin-top: 50px;
 }
-.vamosConversar::after {
+.btnConversar::after {
   content: ' →';
+}
+
+@media (max-width: 900px) {
+  .containerAbout {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  .about {
+    padding-right: 5rem;
+  }
 }

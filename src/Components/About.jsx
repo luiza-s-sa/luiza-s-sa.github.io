@@ -4,15 +4,15 @@ import styles from './About.module.css';
 
 const About = () => {
   return (
-    <section className={styles.about}>
-      <div className={styles.apresentacao}>
-        <h2 className="antetitulo">/ Sobre</h2>
+    <section className={styles.containerAbout}>
+      <div className={styles.about}>
+        <p className="antetitulo">/ Sobre</p>
         <h1 className="titulo">Olá!</h1>
-        <p className={styles.descricao}>
+        <div className={styles.intro}>
           Me chamo Luiza, moro em Porto Alegre, tenho 35 anos e estou em
           transição de carreira para o desenvolvimento front-end.
-        </p>
-        <p className="texto">
+        </div>
+        <div className={`${styles.apresentacao} texto`}>
           <p>
             Sou formada em Arquitetura e foi através dela que tive meu primeiro
             contato com a programação. Ao trabalhar no desenvolvimento de
@@ -31,12 +31,12 @@ const About = () => {
             Sigo buscando aprender e aprofundar meus conhecimentos e
             desenvolvendo projetos para colocar tudo em prática.
           </p>
-        </p>
+        </div>
         <a
           href="https://wa.me/message/222CUARQY7NJL1"
           target="_blank"
           rel="noopener noreferrer"
-          className={styles.vamosConversar}
+          className={styles.btnConversar}
         >
           Vamos conversar?
         </a>
