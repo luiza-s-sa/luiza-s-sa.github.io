@@ -1,16 +1,9 @@
 .containerAbout {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
+  display: flex;
   flex: 1;
-  align-items: center;
-}
-
-.about {
-  grid-column: 1;
-  padding-right: 10rem;
-}
-.dados {
-  grid-column: 2;
+  gap: 10rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 
 .intro {
@@ -18,12 +11,10 @@
   font-size: 1.7rem;
   margin-bottom: 1rem;
 }
-
 .apresentacao {
+  font-size: 1rem;
   margin-bottom: 2rem;
-  font-size: .85rem;
 }
-
 .btnConversar {
   color: var(--destaque);
   font-family: var(--fonte-titulo);
@@ -34,15 +25,65 @@
   content: ' →';
 }
 
-@media (max-width: 900px) {
+
+.infos {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  flex-shrink: 0;
+  width: 28rem;
+}
+.tituloInfos {
+  margin-bottom: 1rem;
+}
+.item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .5rem 0;
+  border-top: 1px solid var(--dot-color);
+  font-size: .9rem;
+}
+.item span {
+  font-family: var(--fonte-mono);
+  font-size: .8rem;
+  color: var(--texto-secundario);
+  white-space: nowrap;
+}
+.tags {
+  display: flex;
+  font-family: var(--fonte-mono);
+  font-size: .85rem;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+.tags li {
+  border: 1px solid var(--texto);
+  padding: .4rem .8rem;
+  border-radius: 5rem;
+}
+
+
+@media (max-width: 75rem) {
   .containerAbout {
-    display: flex;
     flex-direction: column;
     align-items: start;
-    padding-top: 2rem;
-    padding-bottom: 2rem;
+    gap: 4rem;
+  }
+  .intro {
+    font-size: 1.5rem;
   }
   .about {
-    padding-right: 5rem;
+    max-width: 75%;
   }
+  .infos {
+    max-width: 50rem;
+    width: 100%;
+    padding-bottom: 2rem;
+}
+}
+@media (max-width: 55rem) {
+  .about {
+    max-width: 90%;
+  } 
 }

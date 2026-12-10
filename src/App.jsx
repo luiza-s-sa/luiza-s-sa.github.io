@@ -1,6 +1,6 @@
 import React from 'react';
 import './App.css';
-import { BrowserRouter, Route, Routes } from 'react-router';
+import { HashRouter, Route, Routes } from 'react-router';
 import Home from './Components/Home';
 import Header from './Components/Header';
 import Footer from './Components/Footer';
@@ -19,11 +19,12 @@ const App = () => {
 
   return (
     <>
-      <BrowserRouter>
+      {/* BrowserRouter substituído pelo HashRouter por compatibilidade no GitHub Pages */}
+      <HashRouter>
         <div className="container">
           <Header />
           <main className="mainContainer">
-            <div className="content">
+            <div className="content contentRoutes">
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/sobre" element={<About />} />
@@ -33,7 +34,7 @@ const App = () => {
           </main>
           <Footer tema={tema} setTema={setTema} />
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </>
   );
 };

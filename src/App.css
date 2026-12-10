@@ -73,7 +73,6 @@ li {
   overflow-y: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--texto-secundario) transparent;
-  display: flex;
 }
 .content {
   max-width: 80rem;
@@ -81,6 +80,9 @@ li {
   margin-inline: auto;
   width: 100%; /* necessário para Header e Footer pois são filhos do container que é flex em coluna */
   display: flex;
+}
+.contentRoutes {
+  min-height: 100%;
 }
 
 :focus-visible {

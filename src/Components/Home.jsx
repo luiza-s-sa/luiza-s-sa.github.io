@@ -2,13 +2,15 @@ import React from 'react';
 import styles from './Home.module.css';
 import { Link } from 'react-router';
 import minhaFoto from '../assets/luiza.jpeg';
+import Head from './Head';
 
 const Home = () => {
   return (
     <section className={styles.home}>
+      <Head title="" />
       <div className={styles.info}>
         <p className="antetitulo">/ Porto Alegre, RS</p>
-        <h1 className="titulo">Luiza Sá</h1>
+        <h1 className={`${styles.nome} titulo`}>Luiza Sá</h1>
         <p className={`${styles.descricao} texto`}>
           Desenvolvedora front-end com formação em Arquitetura.
         </p>
