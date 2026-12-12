@@ -13,6 +13,7 @@
 }
 .apresentacao {
   font-size: 1rem;
+  line-height: 1.5;
   margin-bottom: 2rem;
 }
 .btnConversar {
@@ -23,6 +24,7 @@
 }
 .btnConversar::after {
   content: ' →';
+  content: ' →' / '';
 }
 
 
@@ -79,7 +81,6 @@
   .infos {
     max-width: 50rem;
     width: 100%;
-    padding-bottom: 2rem;
 }
 }
 @media (max-width: 55rem) {

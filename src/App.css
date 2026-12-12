@@ -55,6 +55,7 @@ li {
 
 .btn {
   background: var(--destaque);
+  border: 1px solid transparent;
   color: var(--sobre-destaque);
   padding: .6rem 1.2rem;
   border-radius: 2rem;
@@ -68,7 +69,6 @@ li {
   flex-direction: column;
 }
 .mainContainer {
-  width: 100%;
   flex: 1;
   overflow-y: auto;
   scrollbar-width: thin;
@@ -86,7 +86,8 @@ li {
 }
 
 :focus-visible {
-  outline: 1px solid var(--destaque);
+  outline: 2px solid var(--destaque);
+  outline-offset: .5rem;
 }
 
 .titulo {
@@ -105,6 +106,4 @@ li {
 .texto {
   font-family: var(--fonte-texto);
   color: var(--texto);
-  font-size: .9rem;
-  line-height: 1.5rem;
 }

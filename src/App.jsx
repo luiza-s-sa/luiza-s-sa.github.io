@@ -8,13 +8,23 @@ import About from './Components/About';
 import Projects from './Components/Projects';
 
 const App = () => {
-  const [tema, setTema] = React.useState(() =>
-    localStorage.getItem('tema') === 'escuro' ? 'escuro' : 'claro',
-  );
+  const [tema, setTema] = React.useState(() => {
+    try {
+      const scheme = localStorage.getItem('tema');
+      return scheme === 'escuro' ? 'escuro' : 'claro';
+    } catch (erro) {
+      console.error(erro);
+      return 'claro';
+    }
+  });
 
   React.useEffect(() => {
     document.documentElement.setAttribute('data-tema', tema);
-    localStorage.setItem('tema', tema);
+    try {
+      localStorage.setItem('tema', tema);
+    } catch (erro) {
+      console.error(erro);
+    }
   }, [tema]);
 
   return (

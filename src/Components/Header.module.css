@@ -43,16 +43,6 @@
   text-underline-offset: .4rem;
 }
 
-  /* content: '';
-  position: absolute;
-  margin: auto;
-  inset: 0;
-  width: 1.5rem;
-  height: 2px;
-  border-radius: 2px;
-  background: currentColor;
-  transition: transform .3s; */
-
 /* estilos mobile */
 /* botão */
 .mobileButton {

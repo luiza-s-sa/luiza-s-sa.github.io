@@ -1,0 +1,71 @@
+.containerProjects {
+  padding-top: 2rem;
+}
+
+
+.projetos {
+  padding-block: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+
+.projeto {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 3rem;
+  border-top: 1px solid var(--dot-color);
+  padding-top: 3rem;
+}
+.projeto img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: .2rem;
+  border: 1px dashed var(--texto);
+}
+.projetoInfo {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+
+.codigo {
+  font-family: var(--fonte-mono);
+  font-size: 1rem;
+  color: var(--destaque);
+}
+.nomeProjeto {
+  font-family: var(--fonte-titulo);
+  font-size: 2.5rem;
+}
+.descricao {
+  font-family: var(--fonte-texto);
+}
+.tags {
+  display: flex;
+  font-family: var(--fonte-mono);
+  font-size: .85rem;
+  gap: .5rem;
+  flex-wrap: wrap;
+  padding-top: .5rem;
+}
+.tags li {
+  border: 1px solid var(--texto);
+  padding: .4rem .8rem;
+  border-radius: 5rem;
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1.5rem;
+}
+.btnGithub {
+  background-color: transparent;
+  border: 1px solid var(--texto);
+  color: var(--texto);
+}
