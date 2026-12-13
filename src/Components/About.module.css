@@ -52,19 +52,6 @@
   color: var(--texto-secundario);
   white-space: nowrap;
 }
-.tags {
-  display: flex;
-  font-family: var(--fonte-mono);
-  font-size: .85rem;
-  gap: .5rem;
-  flex-wrap: wrap;
-}
-.tags li {
-  border: 1px solid var(--texto);
-  padding: .4rem .8rem;
-  border-radius: 5rem;
-}
-
 
 @media (max-width: 75rem) {
   .containerAbout {

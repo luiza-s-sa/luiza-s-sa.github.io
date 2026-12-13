@@ -107,3 +107,17 @@ li {
   font-family: var(--fonte-texto);
   color: var(--texto);
 }
+
+.tags {
+  display: flex;
+  font-family: var(--fonte-mono);
+  font-size: .85rem;
+  gap: .5rem;
+  flex-wrap: wrap;
+  padding-top: .5rem;
+}
+.tags li {
+  border: 1px solid var(--texto);
+  padding: .4rem .8rem;
+  border-radius: 5rem;
+}

@@ -25,7 +25,7 @@ const Projects = () => {
               <h2 className={styles.nomeProjeto}>{projeto.nome}</h2>
               <h3 className="antetitulo">/ Sobre</h3>
               <p className={styles.descricao}>{projeto.descricao}</p>
-              <ul className={styles.tags} aria-label="tecnologias utilizadas">
+              <ul className="tags" aria-label="tecnologias utilizadas">
                 {projeto.tags.map((tag) => (
                   <li key={tag}>{tag}</li>
                 ))}
@@ -36,7 +36,7 @@ const Projects = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn"
-                  aria-label={projeto.labelProjeto}
+                  aria-label={`Ver projeto ${projeto.nome}`}
                 >
                   Ver Projeto <span aria-hidden="true">↗</span>
                 </a>
@@ -45,7 +45,7 @@ const Projects = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`${styles.btnGithub} btn`}
-                  aria-label={projeto.labelGithub}
+                  aria-label={`Código no Github do projeto ${projeto.nome}`}
                 >
                   Código no GitHub <span aria-hidden="true">↗</span>
                 </a>

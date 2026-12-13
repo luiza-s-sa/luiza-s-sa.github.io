@@ -82,7 +82,7 @@ const About = () => {
         </section>
         <section>
           <h2 className={`${styles.tituloInfos} antetitulo`}>/ Tecnologias</h2>
-          <ul className={styles.tags}>
+          <ul className="tags">
             <li>HTML</li>
             <li>CSS</li>
             <li>JavaScript</li>

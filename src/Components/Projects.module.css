@@ -1,5 +1,6 @@
 .containerProjects {
   padding-top: 2rem;
+  flex: 1;
 }
 
 
@@ -44,19 +45,8 @@
 }
 .descricao {
   font-family: var(--fonte-texto);
-}
-.tags {
-  display: flex;
-  font-family: var(--fonte-mono);
-  font-size: .85rem;
-  gap: .5rem;
-  flex-wrap: wrap;
-  padding-top: .5rem;
-}
-.tags li {
-  border: 1px solid var(--texto);
-  padding: .4rem .8rem;
-  border-radius: 5rem;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 .links {
   display: flex;
@@ -68,4 +58,12 @@
   background-color: transparent;
   border: 1px solid var(--texto);
   color: var(--texto);
+}
+
+
+
+@media (max-width: 55rem) {
+  .projeto {
+    grid-template-columns: 1fr;
+  }
 }
