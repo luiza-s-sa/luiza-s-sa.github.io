@@ -62,8 +62,20 @@
 
 
 
-@media (max-width: 55rem) {
+@media (max-width: 68rem) {
+  .projeto img {
+    aspect-ratio: 5/4;
+  }
+}
+@media (max-width: 54rem) {
   .projeto {
     grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .projeto img {
+    aspect-ratio: 21/9;
+  }
+  .nomeProjeto {
+    font-size: 2rem;
   }
 }

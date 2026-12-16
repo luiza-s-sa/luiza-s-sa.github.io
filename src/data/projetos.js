@@ -6,7 +6,7 @@ import Login from '../assets/Projeto-Login.png';
 const projetos = [
   {
     id: '01',
-    nome: 'Dogs - Rede Social para Cachorros',
+    nome: 'Dogs - Rede Social para Cães',
     descricao:
       'Rede social para pets feita em React, em que os usuários compartilham fotos e interagem entre si. Inclui gerenciamento de estado global, rotas dinâmicas, upload de imagens e interface responsiva, com os dados vindo de uma API REST. Projeto do curso de React da Origamid.',
     tags: [
@@ -43,8 +43,8 @@ const projetos = [
     id: '03',
     nome: 'Lista de Tarefas',
     descricao:
-      'Aplicação web interativa desenvolvida no curso de JavaScript da Origamid, utilizando HTML, CSS e JavaScript puro (ES6+), sem uso de frameworks. O projeto reúne componentes construídos do zero — como modal, tooltip, menu mobile, accordion list e navegação por abas — além de animações ao scroll e consumo de APIs via Fetch para carregamento dinâmico de dados.',
-    tags: ['JavaScript ES6+', 'CSS3', 'HTML', 'LocalStorage'],
+      'Lista de tarefas feita em JavaScript puro para praticar manipulação do DOM e armazenamento no navegador. Permite adicionar, editar, concluir e remover tarefas, que ficam salvas no localStorage com a data de criação e continuam ali quando a página é recarregada.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'DOM', 'localStorage'],
     imagem: Checklist,
     imagemAlt: 'Página inicial do projeto Lista de Tarefas',
     linkProjeto: 'https://luiza-s-sa.github.io/lista-tarefas/',
@@ -54,8 +54,8 @@ const projetos = [
     id: '04',
     nome: 'Página de Login',
     descricao:
-      'Aplicação web interativa desenvolvida no curso de JavaScript da Origamid, utilizando HTML, CSS e JavaScript puro (ES6+), sem uso de frameworks. O projeto reúne componentes construídos do zero — como modal, tooltip, menu mobile, accordion list e navegação por abas — além de animações ao scroll e consumo de APIs via Fetch para carregamento dinâmico de dados.',
-    tags: ['JavaScript ES6+', 'CSS3', 'HTML'],
+      'Tela de login e cadastro com transição animada: ao alternar entre os formulários, um painel desliza de um lado para o outro e muda de forma. Criada a partir de um tutorial para praticar transições e animações em CSS, com JavaScript só para alternar o estado da tela. É apenas a interface, sem autenticação, e tem layout adaptado para celular.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'CSS Animations'],
     imagem: Login,
     imagemAlt: 'Página do projeto Página de Login',
     linkProjeto: 'https://luiza-s-sa.github.io/pagina-login/',
