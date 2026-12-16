@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import './App.css';
 import { HashRouter, Route, Routes } from 'react-router';
 import Home from './Components/Home';
@@ -6,6 +6,7 @@ import Header from './Components/Header';
 import Footer from './Components/Footer';
 import About from './Components/About';
 import Projects from './Components/Projects';
+import Localizador from './Components/Localizador';
 
 const App = () => {
   const [tema, setTema] = React.useState(() => {
@@ -27,13 +28,15 @@ const App = () => {
     }
   }, [tema]);
 
+  const mainRef = useRef();
+
   return (
     <>
       {/* BrowserRouter substituído pelo HashRouter por compatibilidade no GitHub Pages */}
       <HashRouter>
         <div className="container">
           <Header />
-          <main className="mainContainer">
+          <main className="mainContainer" ref={mainRef}>
             <div className="content contentRoutes">
               <Routes>
                 <Route path="/" element={<Home />} />
@@ -43,6 +46,7 @@ const App = () => {
             </div>
           </main>
           <Footer tema={tema} setTema={setTema} />
+          <Localizador mainRef={mainRef} />
         </div>
       </HashRouter>
     </>
